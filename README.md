@@ -1,72 +1,97 @@
 # Luigui Herrera
 
-**Quantitative Finance Research · Portfolio Research · Econometrics · Systematic Strategies**
+**Quantitative Research & Development · Systematic Investing · Computational Finance**
 
-MSc Economics, Finance & Computing Science  
-**Quantitative Finance emphasis** · Based in Spain
+PhD Student in Economics, Business, Finance & Computing — University of Huelva  
+MSc in Economics, Finance & Computing Science — Quantitative Finance emphasis  
+Chemical Engineer · Financial Advisor · Based in Spain
 
-I work on quantitative finance, portfolio research, econometrics, market regimes and machine learning in finance.
+I work at the intersection of quantitative finance, econometrics, data science and computational research.
+
+My interests lie in understanding financial markets through empirical evidence, developing systematic investment methodologies and building reproducible computational tools for research, portfolio allocation and risk analysis.
 
 ## Research Focus
 
-- Quantitative portfolio research
-- Dynamic asset allocation
-- Market regimes
-- Econometrics and statistical validation
-- Robust backtesting
-- Portfolio risk and fragility
-- Machine learning and deep reinforcement learning in finance
+- Systematic investing and alpha research
+- Financial econometrics and time-series analysis
+- Quantitative portfolio research and asset allocation
+- Market regimes and cross-asset dynamics
+- Statistical inference and robust backtesting
+- Portfolio risk, fragility and stress testing
+- Machine learning and reinforcement learning in finance
 
-## How I Work
+## Computational Research & Development
 
-**Question → Hypothesis → Data → Assumptions → Benchmarks → Test → Robustness → Conclusion**
+My projects connect financial research with computational implementation, with particular attention to:
 
-I prefer to:
+- Financial data acquisition, processing and validation
+- Statistical analysis and quantitative modelling
+- Automated data pipelines and research workflows
+- Reproducible experiments and version-controlled methodologies
+- Data quality, traceability and model reliability
+- Cloud-based research infrastructure
 
-- define the question before building the model;
-- make assumptions, constraints, costs and data boundaries explicit;
-- compare against credible benchmarks;
-- keep model selection separate from out-of-sample evaluation;
-- distinguish performance from statistical evidence;
-- test whether results survive different periods, seeds, assumptions and specifications;
-- look for what breaks the result, not only what confirms it;
-- preserve the path from inputs to conclusions;
-- report negative results when they matter;
-- avoid false precision;
-- keep the work reproducible and inspectable.
+## Research Methodology
+
+**Question → Hypothesis → Data → Model → Benchmark → Test → Robustness → Conclusion**
+
+I approach quantitative research through:
+
+- Explicit assumptions, constraints and transaction costs.
+- Credible benchmarks and out-of-sample evaluation.
+- Statistical validation beyond descriptive performance metrics.
+- Sensitivity analysis across periods, parameters and random seeds.
+- Reproducible experiments and transparent reporting.
+- Critical examination of negative results and model limitations.
 
 I am not interested in making a model win.
 
-I am interested in knowing **what survives the test and what does not**.
+I am interested in understanding **what survives the test and what does not**.
 
-## Selected Research & Tools
+## Selected Research & Development
 
 ### [DRL Portfolio Evaluation](https://github.com/luiguiHerrera/drl-portfolio-evaluation)
 
-A falsification-oriented evaluation of TD3 for cross-asset portfolio allocation.
+*Systematic Investment Research · Machine Learning · Statistical Validation*
 
-I test whether the result survives matched benchmarks, transaction costs, cash assumptions, multiple training seeds, walk-forward evaluation and statistical controls.
+A falsification-oriented evaluation of deep reinforcement learning for cross-asset portfolio allocation, using TD3 as a case study.
 
-The result is mixed: **TD3 remains competitive in some settings, but statistical superiority over the full benchmark universe is not established.**
+The experimental framework includes walk-forward evaluation, multiple training seeds, transaction costs, deterministic benchmarks, bootstrap inference and White's Reality Check.
 
-→ [Research page](https://www.luiguiherrera.com/investigacion/td3)
+The findings demonstrate the importance of distinguishing descriptive performance from statistical evidence of superiority.
+
+→ [Research and methodology](https://www.luiguiherrera.com/investigacion/td3)
 
 ### [Portfolio Fragility Lab](https://github.com/luiguiHerrera/portfolio-fragility-lab)
 
-An open-source, local-first Python tool for analyzing portfolio fragility beyond standard return and volatility metrics.
+*Quantitative Risk Research · Python · Statistical Computing*
 
-It looks at concentration, dependency, co-movement, drawdowns, historical replay and explicit hypothetical stress.
+An open-source, deterministic Python library for analysing portfolio concentration, asset dependencies, risk contributions and structural fragility.
+
+The framework includes historical stress replay, hypothetical scenarios, input validation and machine-readable analytical outputs.
 
 → [Project page](https://www.luiguiherrera.com/fragilidad-de-portafolio)
 
 ### [Investment Research Lab](https://github.com/luiguiHerrera/Luiguiherrera-web)
 
-My public quantitative investment research platform.
+*Financial Data · Research Infrastructure · Quantitative Analytics*
 
-It includes market-regime analysis, statistical market levels, portfolio diagnostics, research experiments and published market reports.
+A public computational research platform integrating financial time-series analysis, empirical statistical distributions, market-regime monitoring, portfolio diagnostics and published investment research.
+
+The platform incorporates automated financial data workflows, quantitative indicators and cloud-based infrastructure.
 
 → [luiguiherrera.com](https://www.luiguiherrera.com)
 
-## Interests
+## Technical Development
 
-Quant Research · Portfolio Research · Systematic Investment Research · Quantitative Finance · Research Collaboration
+Technologies used across my projects:
+
+Python · TypeScript · Git · GitHub Actions · AWS · Vercel
+
+Current areas of technical development include advanced Python, SQL, financial data engineering, statistical computing and machine learning.
+
+## Research Interests & Collaboration
+
+Quantitative Research · Systematic Investing · Financial Data Science · Computational Economics · Portfolio Research
+
+[Research website](https://www.luiguiherrera.com)
